@@ -6,7 +6,8 @@ public class Principal {
    Metodos m = new Metodos();     
    int a = Integer.parseInt(JOptionPane.showInputDialog("Digite um número: "));
    int b = Integer.parseInt(JOptionPane.showInputDialog("Digite outro número: "));   
- 
-   System.out.println(m.MultiplicaSoma(a, b));
+   int resultado = 0;
+   System.out.println(m.MultiplicaSoma(a, b, resultado));
  }    
 }
+
