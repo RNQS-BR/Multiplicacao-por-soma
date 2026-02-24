@@ -6,12 +6,13 @@ public class Metodos {
         super();
     }
     
-   public int MultiplicaSoma(int a, int b){
-       int resultado = 0;
-       for(a=a; a>0 ;a--){
-           resultado += b;
-       }
-       return resultado;
+   public int MultiplicaSoma(int a, int b, int resultado){
+    if(a==0){
+        return resultado;
+    }else{
+        return MultiplicaSoma(a-1,b, resultado+b);
+    }
    }
 
 }
+
